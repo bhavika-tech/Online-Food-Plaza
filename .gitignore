@@ -1,0 +1,7 @@
+build/
+.metadata/
+Servers/
+apache-tomcat*/
+*.zip
+*.jar
+*.log
